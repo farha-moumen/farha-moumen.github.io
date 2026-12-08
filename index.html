@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عالم لونا الملون | كل روابطنا في مكان واحد</title>
+<meta name="description" content="قصص وأغاني للأطفال بالعربية. قناة يوتيوب، قوائم التشغيل، وأحدث القصص، كلها هنا.">
+<meta name="author" content="Farha Moumen Shaban">
+<meta property="og:type" content="website">
+<meta property="og:title" content="عالم لونا الملون">
+<meta property="og:description" content="قصص وأغاني للأطفال بالعربية. كل أعمالنا وروابطنا في مكان واحد.">
+<meta property="og:image" content="https://farha-moumen.github.io/luna-banner.jpg">
+<meta property="og:url" content="https://farha-moumen.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="avatar.png">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: "Segoe UI", Tahoma, "Noto Kufi Arabic", "Noto Sans Arabic", Arial, sans-serif;
+    background: #f3eefb;
+    color: #4a2a75;
+    line-height: 1.5;
+    min-height: 100vh;
+    padding: 24px 12px 40px;
+  }
+  .card {
+    max-width: 620px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 10px 40px rgba(109, 63, 192, 0.14);
+    padding: 8px 8px 20px;
+  }
+  .luna-hero-banner {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+    border-radius: 18px;
+  }
+  .luna-hero-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 8px;
+  }
+  .luna-avatar {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    border: 4px solid #ffd94d;
+    box-shadow: 0 4px 18px rgba(109, 63, 192, 0.35);
+    margin-top: -56px;
+    background: #fff;
+    object-fit: cover;
+  }
+  .luna-title { margin: 12px 0 4px; font-size: 26px; font-weight: 700; color: #5b2d8e; }
+  .luna-tagline { margin: 0 0 4px; font-size: 14px; line-height: 22px; color: #7a6a8a; }
+  section { margin-top: 26px; padding: 0 10px; }
+  h2 { font-size: 17px; font-weight: 700; color: #5b2d8e; margin-bottom: 12px; }
+  .luna-links, .luna-stories { display: flex; flex-direction: column; gap: 10px; }
+  .luna-link {
+    display: flex; align-items: center; gap: 12px;
+    min-height: 52px; padding: 10px 16px;
+    border-radius: 14px; border: 1px solid #e6dcf5;
+    background: #faf7ff; color: #4a2a75; text-decoration: none;
+    transition: background 120ms ease;
+  }
+  .luna-link:hover { background: #f1e9fc; }
+  .luna-link-primary {
+    background: linear-gradient(135deg, #7b3fd1, #a855f7);
+    border-color: transparent; color: #fff;
+  }
+  .luna-link-primary:hover { background: linear-gradient(135deg, #6d32bd, #9647ea); }
+  .luna-link-text { display: flex; flex-direction: column; gap: 2px; }
+  .luna-link-text strong { font-size: 15px; font-weight: 600; }
+  .luna-link-text small { font-size: 12px; opacity: 0.85; }
+  .luna-link-play {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; flex: none; border-radius: 50%;
+    background: rgba(255,255,255,0.22); color: #ffd94d; font-size: 14px;
+  }
+  .luna-link-star { color: #c9a8f0; font-size: 16px; flex: none; }
+  .luna-story {
+    display: flex; align-items: center; gap: 12px;
+    min-height: 52px; padding: 10px 16px;
+    border-radius: 14px; border: 1px solid #eee8f7;
+    background: #fff; color: #4a2a75; text-decoration: none;
+  }
+  .luna-story.is-live { border-color: #d9c8f2; background: #faf7ff; }
+  .luna-story.is-live:hover { background: #f1e9fc; }
+  .luna-story-star { color: #f4b81e; font-size: 18px; flex: none; }
+  .luna-story-text { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+  .luna-story-text strong { font-size: 15px; font-weight: 600; }
+  .luna-story-text small { font-size: 12px; color: #8a7a9a; }
+  .luna-story-badge {
+    flex: none; font-size: 12px; font-weight: 600;
+    padding: 4px 10px; border-radius: 999px;
+    background: #efe9f6; color: #8a7a9a;
+  }
+  .luna-story-badge.is-live { background: #ffd94d; color: #5b3a00; }
+  .closing { margin-top: 28px; text-align: center; font-size: 12px; color: #9a8baa; }
+  .owner { margin-top: 8px; text-align: center; font-size: 12px; color: #9a8baa; direction: ltr; }
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="luna-hero">
+    <img class="luna-hero-banner" src="luna-banner.jpg" alt="لونا وأصدقاؤها فوق الغيوم تحت القمر والنجوم">
+    <div class="luna-hero-body">
+      <img class="luna-avatar" src="avatar.png" alt="لونا">
+      <h1 class="luna-title">عالم لونا الملون</h1>
+      <p class="luna-tagline">قصص وأغاني للأطفال بالعربية. كل أعمالنا وروابطنا في مكان واحد.</p>
+    </div>
+  </div>
+
+  <section>
+    <h2>تابعونا</h2>
+    <div class="luna-links" id="socials"></div>
+  </section>
+
+  <section>
+    <h2>قوائم التشغيل</h2>
+    <div class="luna-links" id="playlists"></div>
+  </section>
+
+  <section>
+    <h2>أحدث القصص</h2>
+    <div class="luna-stories" id="stories"></div>
+  </section>
+
+  <p class="closing">آخر تحديث 8 ديسمبر 2026. تُضاف القصص الجديدة هنا فور صدورها.</p>
+  <p class="owner">Farha Moumen Shaban</p>
+</main>
+
+<script>
+// ============================================================
+// HOW TO UPDATE: everything below is plain data.
+// - New social account? add one line to `socials`.
+// - New playlist? add one line to `playlists`.
+// - New story? add one line to `stories` with its publish date
+//   (Cairo time, GMT+2). The entry flips from "قريبًا" to a live
+//   link automatically when that time passes.
+// ============================================================
+var CHANNEL_URL = 'https://www.youtube.com/channel/UCZyawZIAi5JQldMCEZyCtvA';
+
+var socials = [
+  { name: 'قناة يوتيوب', detail: 'اشتركوا ليصلكم كل جديد', href: CHANNEL_URL }
+];
+
+var playlists = [
+  { name: 'حواديت لونا', href: 'https://www.youtube.com/playlist?list=PLOTc6PweI9j8' },
+  { name: 'مغامرات في الغابة', href: 'https://www.youtube.com/playlist?list=PLYqlaI73dmTg' },
+  { name: 'حواديت قبل النوم', href: 'https://www.youtube.com/playlist?list=PLR6jyPBn3-m8' },
+  { name: 'قصص فيها عبرة', href: 'https://www.youtube.com/playlist?list=PLDWgUGuYBRu4' },
+  { name: 'عالم الحيوانات', href: 'https://www.youtube.com/playlist?list=PLTcusfzyEa2k' }
+];
+
+var stories = [
+  { name: 'قصة بندق', dateLabel: 'الأربعاء 9 ديسمبر', publishAt: '2026-12-09T18:00:00+02:00', href: 'https://youtu.be/jzylMd1Cl7k' },
+  { name: 'قصة زيزو', dateLabel: 'الخميس 10 ديسمبر', publishAt: '2026-12-10T18:00:00+02:00', href: 'https://youtu.be/TrfsfnggGrk' },
+  { name: 'قصة تيمو', dateLabel: 'الجمعة 11 ديسمبر', publishAt: '2026-12-11T16:00:00+02:00', href: 'https://youtu.be/bG6VF9QowR4' },
+  { name: 'قصة لولي', dateLabel: 'السبت 12 ديسمبر', publishAt: '2026-12-12T16:00:00+02:00', href: 'https://youtu.be/XYCKLFsGmoI' },
+  { name: 'قصة توتا', dateLabel: 'الأحد 13 ديسمبر', publishAt: '2026-12-13T16:00:00+02:00', href: 'https://youtu.be/ricDWPYzNe0' }
+];
+
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+socials.forEach(function (s) {
+  var a = el('a', 'luna-link luna-link-primary');
+  a.href = s.href; a.target = '_blank'; a.rel = 'noreferrer';
+  var play = el('span', 'luna-link-play', '▶'); play.setAttribute('aria-hidden', 'true');
+  var txt = el('span', 'luna-link-text');
+  txt.appendChild(el('strong', null, s.name));
+  txt.appendChild(el('small', null, s.detail));
+  a.appendChild(play); a.appendChild(txt);
+  document.getElementById('socials').appendChild(a);
+});
+
+playlists.forEach(function (p) {
+  var a = el('a', 'luna-link');
+  a.href = p.href; a.target = '_blank'; a.rel = 'noreferrer';
+  var star = el('span', 'luna-link-star', '✦'); star.setAttribute('aria-hidden', 'true');
+  var txt = el('span', 'luna-link-text');
+  txt.appendChild(el('strong', null, p.name));
+  a.appendChild(star); a.appendChild(txt);
+  document.getElementById('playlists').appendChild(a);
+});
+
+stories.forEach(function (s) {
+  var live = Date.now() >= Date.parse(s.publishAt);
+  var box = el(live ? 'a' : 'div', 'luna-story' + (live ? ' is-live' : ''));
+  if (live) { box.href = s.href; box.target = '_blank'; box.rel = 'noreferrer'; }
+  else box.setAttribute('aria-disabled', 'true');
+  var star = el('span', 'luna-story-star', live ? '★' : '☆'); star.setAttribute('aria-hidden', 'true');
+  var txt = el('span', 'luna-story-text');
+  txt.appendChild(el('strong', null, s.name));
+  txt.appendChild(el('small', null, live ? 'شاهدوها الآن على يوتيوب' : 'قريبًا، ' + s.dateLabel));
+  var badge = el('span', 'luna-story-badge' + (live ? ' is-live' : ''), live ? 'شاهدوا' : 'قريبًا');
+  box.appendChild(star); box.appendChild(txt); box.appendChild(badge);
+  document.getElementById('stories').appendChild(box);
+});
+</script>
+</body>
+</html>
