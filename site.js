@@ -1,0 +1,1 @@
+(function(){var now=new Date();document.querySelectorAll('[data-date]').forEach(function(el){var d=el.getAttribute('data-date');var t=new Date(d);if(el.getAttribute('data-nov')||(d&&!isNaN(t)&&t>now)){el.querySelectorAll('.soon').forEach(function(s){s.hidden=false});el.classList.add('upcoming')}})})();
