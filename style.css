@@ -31,3 +31,12 @@ h2{font-size:28px;color:var(--pink);margin-bottom:20px;text-align:center}
 .foot{text-align:center;padding:30px 16px;background:var(--pl)}.foot img{margin:0 auto 8px;border-radius:50%;border:3px solid var(--y)}
 @media(max-width:560px){.top{justify-content:center}.top nav{gap:10px;font-size:14px}}
 .top nav a{white-space:nowrap}@media(max-width:360px){.top{padding:6px 8px}.top nav{gap:8px;font-size:13px}.btn.small{padding:3px 10px;font-size:13px}}
+
+/* --- language switcher and baby section (added 2026-12-11) --- */
+.top nav{flex-wrap:wrap;justify-content:center;row-gap:6px}
+.langs{display:inline-flex;align-items:center;gap:2px;background:var(--pl);border-radius:999px;padding:3px}
+.langs a{padding:2px 10px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;color:var(--ink);line-height:1.6}
+.langs a[aria-current="true"]{background:#fff;color:var(--p);box-shadow:0 1px 3px rgba(123,79,201,.25)}
+.babylead{max-width:720px;margin:0 auto 22px;text-align:center;font-size:18px}
+.center{text-align:center}
+@media(max-width:560px){.top{position:static}.top nav{gap:10px}.langs a{padding:2px 8px;font-size:12px}}
